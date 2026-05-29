@@ -1,0 +1,18 @@
+# Environments
+venv/
+env/
+.env
+
+# Database
+data/
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS Files
+.DS_Store
+Thumbs.db
